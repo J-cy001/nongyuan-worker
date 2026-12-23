@@ -3,11 +3,11 @@ main = "src/index.js"
 compatibility_date = "2026-12-01"
 workers_dev = true
 
-# D1 数据库：先执行 `wrangler d1 create nongyuan`，把返回的 database_id 填到下面
+# D1 数据库
 [[d1_databases]]
 binding = "DB"
 database_name = "nongyuan"
-database_id = "REPLACE_WITH_D1_DATABASE_ID"
+database_id = "ddd0de38-eec2-471b-8735-319d966207b6"
 
 # 管理员令牌不要写在这里，用 secret 设置：
 #   wrangler secret put ADMIN_TOKEN
